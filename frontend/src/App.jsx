@@ -1,15 +1,16 @@
 
 import Navbar from "./components/Navbar/Navbar";
+import Hero from "./components/Hero/Hero";
 
 function App() {
   return (
     <>
       <Navbar />
-
-      <h1>Welcome to ManSat</h1>
-      <p>Every Journey Tells a Story.</p>
+      <Hero />
     </>
   );
 }
 
 export default App;
+
+     
